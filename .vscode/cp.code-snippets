@@ -1,0 +1,23 @@
+{
+  "cp": {
+    "prefix": "cp",
+    "body": [
+      "#include<bits/stdc++.h>",
+      "using namespace std;",
+      "#define optimize() ios::sync_with_stdio(false);cin.tie(NULL);",
+      "#define ll long long",
+      "#define endl '\\n'",
+      "",
+      "int main(){",
+      "    optimize();",
+      "",
+      "    int t; cin>>t;",
+      "    while(t--){",
+      "        ",
+      "    }",
+      "",
+      "    return 0;",
+      "}"
+    ]
+  }
+}
